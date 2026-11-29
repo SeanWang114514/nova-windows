@@ -1,0 +1,38 @@
+# Nova 星语的主题。每个 .yaml 是一套主题，文件名就是主题的编号。
+# Mono 黑白 · 浅色：五色词块压成浅灰阶梯，焦点反白，风格接近 Windows 11 微软拼音的克制感。
+# 放在用户目录的 nova_themes/ 里；改完在设置里重新选一次这个主题，或者点「重新加载设置」。
+version: 1
+name: "Mono 浅色"  # 名字：设置里显示的名字
+author: "SeanWang114514"  # 作者
+appearance: light  # 深浅：dark 深色 / light 浅色；「跟随系统」时按它分组
+
+font:
+  face: ""  # 正文字体：空为系统字体；可写多个，逗号分隔，前面的优先
+  mono: ""  # 等宽字体：序号、字母行用；空为系统等宽字体
+  size: 15  # 字号：正文字号（点），序号和字母行按比例跟着变
+
+shape:
+  card_radius: 8  # 底板圆角：普通候选列表底板的圆角
+  chip_radius: 6  # 词块圆角：词块、备选格的圆角
+  edge: 8  # 四周留白
+  chip_padding: 8  # 词块左右留白
+  column_gap: 8  # 词块间距
+  row_height: 1.35  # 行高：行高是字号的几倍（默认 1.5，收紧一点更接近成品输入法）
+  chip_height: 1.35  # 词块高度：词块高是字号的几倍（默认 1.6，过高会显得松散）
+
+colors:
+  # 浅色版反过来：越深越需要看。
+  blue: "#dedede"  # 普通词块
+  green: "#d6d6d6"  # 选过的词
+  purple: "#cbcbcb"  # 改过的词：Nova 结合上下文改过的词
+  orange: "#b4b4b4"  # 拿不准的词：最深的一档
+  chip_text: "#1a1a1a"  # 词块上的字
+  focus: "#3a3a3a"  # 焦点词块：反白。不用纯黑——面板透明，压在黑色应用上纯黑会化掉
+  focus_text: "#ffffff"  # 焦点上的字
+  alt_fill: "#efefef"  # 备选格：备选格、字母行的底色
+  alt_hover: "#e2e2e2"  # 悬停的备选格
+  card: "#ffffff"  # 列表底板：普通候选列表和状态消息的底色
+  text: "#161616"  # 文字：备选、列表里的字
+  dim: "#7a7a7a"  # 次要文字：序号、注释、没盖到的字母
+  share: "#a8a8a8"  # 词频比例
+  branch: "#c8c8c8"  # 分支线
